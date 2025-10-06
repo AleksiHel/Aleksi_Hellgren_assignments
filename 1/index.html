@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saveur - Fine Dining Experience</title>
+    <meta name="description" content="Saveur - Experience exceptional fine dining with our carefully crafted menu and elegant atmosphere">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <!-- Restaurant Logo/Brand -->
+                <a href="#home" class="nav-logo" aria-label="Saveur Restaurant Home">
+                    <span class="logo-text">Saveur</span>
+                </a>
+                
+                <!-- Mobile Menu Toggle Button -->
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                
+                <!-- Navigation Menu -->
+                <ul class="nav-menu" id="nav-menu" role="menubar">
+                    <li class="nav-item" role="none">
+                        <a href="#about" class="nav-link" role="menuitem">About Us</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#menu" class="nav-link" role="menuitem">Menu</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#lunch" class="nav-link" role="menuitem">Lunch Menu</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#contact" class="nav-link" role="menuitem">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero" id="home" aria-label="Restaurant introduction">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <!-- Main Heading -->
+                    <h1 class="hero-title">
+                        Welcome to <span class="brand-name">Saveur</span>
+                    </h1>
+                    
+                    <!-- Tagline -->
+                    <p class="hero-tagline">Where Culinary Art Meets Unforgettable Moments</p>
+                    
+                    <!-- Marketing Copy -->
+                    <div class="hero-description">
+                        <p>Experience the finest in contemporary cuisine with locally sourced ingredients, expertly crafted by our award-winning chefs in an atmosphere of refined elegance.</p>
+                    </div>
+                    
+                    <!-- Call-to-Action Buttons -->
+                    <div class="hero-actions">
+                        <a href="#menu" class="btn btn-primary" aria-label="View our dinner menu">
+                            View Menu
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" aria-label="Make a reservation">
+                            Reserve Table
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Image/Background -->
+                <div class="hero-image">
+                    <!-- Placeholder for restaurant image -->
+                    <img src="images/crafted quisine.jpg" 
+                         alt="Elegant dining room at Saveur restaurant featuring modern decor and ambient lighting" 
+                         class="hero-img" 
+                         loading="eager"
+                         width="600" 
+                         height="400">
+                    <div class="image-overlay">
+                        <span class="overlay-text">Elegant Dining Experience</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Restaurant Gallery Section -->
+        <section class="gallery" aria-label="Restaurant gallery">
+            <div class="container">
+                <h2 class="section-title">Experience Saveur</h2>
+                <div class="gallery-grid">
+                    <figure class="gallery-item">
+                        <img src="images/quisine.jpg" 
+                             alt="Beautifully plated gourmet dish with artistic presentation" 
+                             class="gallery-img" 
+                             loading="lazy"
+                             width="400" 
+                             height="300">
+                        <figcaption class="gallery-caption">Artfully Crafted Cuisine</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/atmosphere.jpg" 
+                             alt="Warm and inviting restaurant interior with soft lighting" 
+                             class="gallery-img" 
+                             loading="lazy"
+                             width="400" 
+                             height="300">
+                        <figcaption class="gallery-caption">Warm Atmosphere</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/master chefs.jpg" 
+                             alt="Professional chef preparing food in our open kitchen" 
+                             class="gallery-img" 
+                             loading="lazy"
+                             width="400" 
+                             height="300">
+                        <figcaption class="gallery-caption">Master Chefs</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features/Highlights Section -->
+        <section class="features" aria-label="Restaurant highlights">
+            <div class="container">
+                <h2 class="section-title">Why Choose Saveur?</h2>
+                
+                <div class="features-grid">
+                    <!-- Feature 1: Quality -->
+                    <article class="feature-card">
+                        <div class="feature-icon-container">
+                            <img src="images/quality.jpg" 
+                                 alt="Premium quality dining icon" 
+                                 class="feature-icon" 
+                                 loading="lazy"
+                                 width="80" 
+                                 height="80">
+                        </div>
+                        <h3 class="feature-title">Premium Quality</h3>
+                        <p class="feature-description">
+                            Fresh, locally sourced ingredients prepared with passion and precision by our master chefs.
+                        </p>
+                    </article>
+                    
+                    <!-- Feature 2: Atmosphere -->
+                    <article class="feature-card">
+                        <div class="feature-icon-container">
+                            <img src="images/atmosphere.jpg" 
+                                 alt="Elegant atmosphere icon" 
+                                 class="feature-icon" 
+                                 loading="lazy"
+                                 width="80" 
+                                 height="80">
+                        </div>
+                        <h3 class="feature-title">Elegant Atmosphere</h3>
+                        <p class="feature-description">
+                            Sophisticated ambiance perfect for romantic dinners, business meetings, and special celebrations.
+                        </p>
+                    </article>
+                    
+                    <!-- Feature 3: Service -->
+                    <article class="feature-card">
+                        <div class="feature-icon-container">
+                            <img src="images/service.jpg" 
+                                 alt="Exceptional service icon" 
+                                 class="feature-icon" 
+                                 loading="lazy"
+                                 width="80" 
+                                 height="80">
+                        </div>
+                        <h3 class="feature-title">Exceptional Service</h3>
+                        <p class="feature-description">
+                            Attentive, professional staff dedicated to making your dining experience truly memorable.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advertisement/Promotional Section -->
+        <section class="promotion" aria-label="Special offers">
+            <div class="container">
+                <div class="promo-content">
+                    <h2 class="promo-title">Taste the Extraordinary</h2>
+                    <p class="promo-tagline">"Where Every Dish Tells a Story"</p>
+                    <p class="promo-description">
+                        Join us for an unforgettable culinary journey. From intimate dinners to grand celebrations, 
+                        Saveur transforms every meal into a masterpiece of flavor and presentation.
+                    </p>
+                    <div class="promo-highlight">
+                        <strong>Now Open for Dinner Service</strong> | Tuesday - Sunday, 5:00 PM - 11:00 PM
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Restaurant Info -->
+                <div class="footer-section">
+                    <h3 class="footer-title">Saveur</h3>
+                    <p class="footer-tagline">Fine Dining Redefined</p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about" class="footer-link">About Us</a></li>
+                        <li><a href="#menu" class="footer-link">Menu</a></li>
+                        <li><a href="#lunch" class="footer-link">Lunch Menu</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h4 class="footer-heading">Visit Us</h4>
+                    <address class="footer-address">
+                        123 Gourmet Street<br>
+                        Culinary District<br>
+                        City, State 12345
+                    </address>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2024 Saveur Restaurant. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
